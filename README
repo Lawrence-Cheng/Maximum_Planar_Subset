@@ -1,0 +1,32 @@
+This is README file for Algorithm PA#2
+Author: B10507057 鄭喆
+Date:2025/11/2
+=====
+SYNOPSIS:
+
+./bin/mps (--method=bu|td) <input_file_name> <output_file_name>
+
+This program supports two ways of dynamic programming methods (bu and td) to solve maximum planar subset.
+=====
+DIRECTORY:
+
+bin/	  executable binary
+doc/	  reports
+inputs/   input data 
+outputs/  output result 
+lib/	  library
+src/ 	  source C++ codes
+utility/  checker
+======
+HOW TO COMPILE:
+
+	Under the root directory of this PA, simply type
+	make
+======
+HOW TO RUN:
+
+	cd bin/
+	./bin/mps (--method=bu|td) <input_file_name> <output_file_name>
+	For example,
+	under <student_id>_PA2
+	./bin/mps inputs/12.in outputs/12.out
