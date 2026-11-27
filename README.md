@@ -4,6 +4,8 @@ A C++17 solver for the maximum planar subset problem: given `n` chords of a circ
 
 This was Programming Assignment 2 of the Algorithms course (Fall 2025) at National Taiwan University, Department of Electrical Engineering. The problem appears in VLSI routing, where it models choosing the most connections that can be routed on one layer without crossings.
 
+![The six chords of 12.in on the left, and the three chords of the maximum planar subset on the right](figures/chords_12.png)
+
 ## Problem
 
 The `2n` chord endpoints are numbered `0` to `2n - 1` clockwise around the circle, and no two chords share an endpoint. Let `M(i, j)` be the size of the maximum planar subset among the chords with both endpoints in `[i, j]`. The program computes `M(0, 2n - 1)` and reports the chosen chords.
@@ -49,7 +51,11 @@ Let `k` be the endpoint paired with `j`.
 
 The full chord lists are in `outputs/`.
 
+![The 500 chords of 1000.in on the left, and the 52 chords of the maximum planar subset on the right](figures/chords_1000.png)
+
 ### Running time and memory
+
+![Elapsed time and peak memory of the bottom-up and top-down methods at 1,000, 10,000, and 60,000 endpoints, on log-log axes](figures/performance.png)
 
 Measured with `/usr/bin/time -v` on the course's Linux server.
 
@@ -114,6 +120,8 @@ The first line is the size of the maximum planar subset. Each following line hol
 | `inputs/` | Test cases |
 | `outputs/` | Solutions for each test case |
 | `utilities/` | Course submission checker |
+| `tools/plot_results.py` | Draws the figures in this README |
+| `figures/` | Chord diagrams and the performance chart |
 | `doc/report.pdf` | Report on data structures and performance |
 | `PA2.pdf` | Assignment specification |
 
